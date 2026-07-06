@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Databases
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Local uploads
+uploads/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,79 @@
+COMPANY: TechCorp Inc.
+FOUNDED: 2019
+HEADQUARTERS: Hyderabad, India
+OFFICES: Hyderabad (HQ), Bangalore, Remote-first globally
+EMPLOYEES: 150+ (growing to 400 by end of 2025)
+INDUSTRY: B2B SaaS — HR Tech & Workforce Management
+
+MISSION: Empower every organization to build high-performing, happy teams.
+
+PRODUCTS:
+- TalentOS: Core HRIS platform for 500-5000 employee companies
+- HireFlow: AI-powered Applicant Tracking System (ATS)
+- PulseCheck: Employee engagement and feedback platform
+
+FUNDING: Series B — $28M raised (2023). Investors include Sequoia India and Matrix Partners.
+
+CULTURE & VALUES:
+- Transparency first: All-hands every 2 weeks, P&L shared with all employees
+- Ownership mentality: Every team member owns outcomes, not just tasks
+- Radical candor: We give and receive honest feedback
+- Async-first: We default to written communication; meetings are last resort
+- Work-life integration: Flexible hours, unlimited PTO policy
+
+ENGINEERING:
+- Tech stack: Python (FastAPI), React, PostgreSQL, Kubernetes, AWS
+- Teams: Backend, Frontend, AI/ML, Platform/DevOps, Data
+- Process: 2-week sprints, weekly demos, continuous deployment
+- Engineering blog: blog.techcorp.io
+
+BENEFITS:
+- Health insurance: Full family coverage (medical, dental, vision)
+- Stock options: All full-time employees receive ESOP
+- Learning budget: INR 50,000/year per employee for courses, books, conferences
+- Home office: One-time INR 30,000 setup allowance for remote employees
+- Parental leave: 6 months for primary caregiver, 3 months for secondary
+- Gym/wellness: INR 1,500/month reimbursement
+
+HIRING PROCESS:
+Step 1: Resume screening (2-3 business days)
+Step 2: Recruiter intro call (30 minutes)
+Step 3: Technical / role-specific assessment (take-home, 2-3 hours)
+Step 4: Technical interview with hiring manager (1 hour)
+Step 5: Culture fit interview with team (45 minutes)
+Step 6: Offer within 5 business days of final interview
+
+INTERVIEW TIPS:
+- We value problem-solving approach over memorized answers
+- Be specific: use STAR method for behavioral questions
+- Ask us about our challenges — we appreciate intellectual curiosity
+- Bring your own questions; it's a two-way conversation
+- For engineering roles: we care about systems thinking, not trivia
+
+SALARY & COMPENSATION:
+- We pay at 75th percentile of market (Levels.fyi data)
+- Salary bands are public internally
+- Performance reviews bi-annually (March and September)
+- Bonuses: 5-20% of CTC based on performance and company health
+
+LEAVE POLICY:
+- Annual leave: 18 days/year
+- Sick leave: 12 days/year (no carry-forward limit)
+- Public holidays: 14 days (flexible — can swap for personal observances)
+- Unlimited PTO: above is a floor, not a ceiling; team agreement required
+
+REMOTE WORK:
+- Engineering and Product are fully remote-optional
+- Sales and Customer Success prefer Hyderabad/Bangalore proximity
+- We fly remote employees in for quarterly off-sites
+
+DEI & INCLUSION:
+- 40% of engineering team is women (industry avg: 22%)
+- ERGs: Women in Tech, LGBTQ+ Allies, Mental Health Champions
+- Bias-free hiring: Structured interviews, diverse panels mandatory
+
+CONTACT:
+- General: hello@techcorp.io
+- Careers: careers@techcorp.io
+- LinkedIn: linkedin.com/company/techcorp-inc
+- Website: www.techcorp.io
